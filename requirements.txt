@@ -1,0 +1,7 @@
+fastapi
+numpy
+librosa
+noisereduce
+python-multipart
+uvicorn
+ffmpeg
